@@ -48,6 +48,8 @@
               />
             </div>
           </div>
+
+          <SubscribersTable />
         </div>
       </main>
 
@@ -138,6 +140,7 @@ import { useNewsletter } from '@/composables/manager/useNewsletter';
 import AdminSidebar from '@/components/admin/sidebar/AdminSidebar.vue';
 import NewsletterList from '@/components/admin/newsletter/NewsletterList.vue';
 import NewsletterEditor from '@/components/admin/newsletter/NewsletterEditor.vue';
+import SubscribersTable from '@/components/admin/newsletter/SubscribersTable.vue';
 import BaseButton from '@/components/ui/base/BaseButton.vue';
 
 /* -----------------------
@@ -277,11 +280,11 @@ document.addEventListener('keydown', (e) => {
 
 .admin-content {
   flex: 1;
-  margin-left: 250px;
+  margin-left: 0;
   background: #f3f4f6;
 
   @include tablet {
-    margin-left: 0;
+    margin-left: 250px;
   }
 }
 

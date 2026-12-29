@@ -150,8 +150,12 @@ const { addSubmission } = useSubmissions();
 const onSubmit = () => {
   handleSubmit(async (data) => {
     await new Promise(resolve => setTimeout(resolve, 1500));
-    addSubmission('newsletter', data);
-    console.log('Newsletter soumise:', data);
+    // N'enregistre que les consentements réellement proposés (documents légaux publiés)
+    const shown = legalItems.value.map(item => item.key);
+    const payload = Object.fromEntries(
+      Object.entries(data).filter(([key]) => !(key in legalConfig) || shown.includes(key))
+    );
+    addSubmission('newsletter', payload);
   });
 };
 </script>

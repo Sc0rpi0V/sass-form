@@ -99,7 +99,7 @@ const props = defineProps({
 });
 
 const initialValues = Object.fromEntries(
-  props.questions.map(q => [q.id, q.default ?? ''])
+  props.questions.map(q => [q.id, q.default ?? (q.type === 'rating' ? null : '')])
 );
 
 const validationRules = Object.fromEntries(

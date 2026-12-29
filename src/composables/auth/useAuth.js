@@ -1,4 +1,4 @@
-import { ref, onMounted } from 'vue';
+import { ref } from 'vue';
 
 // Credentials hardcodés
 const ADMIN_EMAIL = 'admin@example.com';
@@ -115,11 +115,10 @@ export function useAuth() {
   };
 
   // Charger l'état au montage du composable
-  onMounted(() => {
-    if (!isAuthenticated.value) {
-      loadAuthState();
-    }
-  });
+  // État partagé au niveau du module : chargé une fois, utilisable aussi hors composant (garde du routeur).
+  if (!isAuthenticated.value) {
+    loadAuthState();
+  }
 
   return {
     isAuthenticated,

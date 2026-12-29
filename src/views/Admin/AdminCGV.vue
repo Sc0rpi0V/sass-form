@@ -277,11 +277,11 @@ document.addEventListener('keydown', (e) => {
 
 .admin-content {
   flex: 1;
-  margin-left: 250px;
+  margin-left: 0;
   background: #f3f4f6;
 
   @include tablet {
-    margin-left: 0;
+    margin-left: 250px;
   }
 }
 

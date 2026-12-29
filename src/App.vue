@@ -8,17 +8,18 @@ const isAdminPage = computed(() => route.path.startsWith('/admin'));
 </script>
 
 <template>
-  <div id="app">
+  <RouterView v-if="isAdminPage" />
+  <div v-else id="app">
     <header class="app-header">
       <div class="container">
         <RouterLink to="/" class="logo-link">
           <h1 class="app-title">Forms Starter Pack</h1>
         </RouterLink>
-        <p class="app-subtitle">Starter Pack</p>
+        <p class="app-subtitle">Formulaires Vue 3 prêts à l’emploi</p>
       </div>
     </header>
 
-    <nav v-if="!isHomePage && !isAdminPage" class="app-nav">
+    <nav v-if="!isHomePage" class="app-nav">
       <div class="container">
         <RouterLink to="/" class="nav-back">← Retour à l'accueil</RouterLink>
       </div>
@@ -33,7 +34,7 @@ const isAdminPage = computed(() => route.path.startsWith('/admin'));
     <footer class="app-footer">
       <div class="container">
         <p class="footer-text">
-          © 2025 Forms Starter Pack -
+          © {{ new Date().getFullYear() }} Forms Starter Pack — Vue 3 · Vite · Sass
         </p>
       </div>
     </footer>

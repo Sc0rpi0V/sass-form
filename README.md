@@ -62,6 +62,8 @@ Ces identifiants sont volontairement codés en dur : c'est une démo sans serveu
 
 ## Déploiement
 
+- **GitHub Pages** (gratuit) : `npm run deploy` compile le site et le publie sur la branche `gh-pages`,
+  servie sur <https://sc0rpi0v.github.io/sass-form/>.
 - **Netlify** : importer le dépôt, `netlify.toml` fournit la commande de build et le dossier `dist`.
   `public/_redirects` renvoie toutes les routes vers `index.html` (routage côté client).
 - **Vercel** : importer le dépôt (preset Vite détecté), `vercel.json` gère la même réécriture.

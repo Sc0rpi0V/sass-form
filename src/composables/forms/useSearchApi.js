@@ -16,7 +16,7 @@ export function useSearchApi() {
 
   const loadProducts = async () => {
     if (!_cachedProducts) {
-      const res = await fetch('/searchApi/products.json');
+      const res = await fetch(`${import.meta.env.BASE_URL}searchApi/products.json`);
       _cachedProducts = await res.json();
     }
     return _cachedProducts;
@@ -24,7 +24,7 @@ export function useSearchApi() {
 
   const loadArticles = async () => {
     if (!_cachedArticles) {
-      const res = await fetch('/searchApi/articles.json');
+      const res = await fetch(`${import.meta.env.BASE_URL}searchApi/articles.json`);
       _cachedArticles = await res.json();
     }
     return _cachedArticles;

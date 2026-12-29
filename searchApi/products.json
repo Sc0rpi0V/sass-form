@@ -1,0 +1,1918 @@
+[
+  {
+    "id": 1,
+    "nom": "T-shirt Urban mesh respirant Série",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 51.13,
+    "tailles_disponibles": [
+      "XXL",
+      "XS",
+      "XL",
+      "L",
+      "S",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Rouge"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 2,
+    "nom": "Chaussures Performance laine mérinos",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 173.64,
+    "tailles_disponibles": [
+      39,
+      45,
+      38,
+      44,
+      41,
+      42
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Marine"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 3,
+    "nom": "T-shirt Active laine mérinos",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 104.3,
+    "tailles_disponibles": [
+      "M",
+      "L",
+      "XXL",
+      "XS",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Vert",
+      "Blanc"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 4,
+    "nom": "Chaussures Active tissu renforcé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 27.75,
+    "tailles_disponibles": [
+      39,
+      40,
+      41,
+      44,
+      42,
+      38,
+      45
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Bleu"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 5,
+    "nom": "Pantalon Sport matière thermique",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 57.54,
+    "tailles_disponibles": [
+      "L",
+      "S",
+      "XXL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Vert",
+      "Blanc",
+      "Gris"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 6,
+    "nom": "Pull Performance tissu renforcé",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 69.2,
+    "tailles_disponibles": [
+      "L",
+      "S",
+      "XS",
+      "XL",
+      "M",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Beige",
+      "Bleu",
+      "Marine",
+      "Gris"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 7,
+    "nom": "Pull Dynamic matière thermique",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 182.7,
+    "tailles_disponibles": [
+      "XXL",
+      "S",
+      "L",
+      "XS",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Marine",
+      "Gris",
+      "Vert"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 8,
+    "nom": "Pull Minimal denim stretch",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 39.21,
+    "tailles_disponibles": [
+      "XS",
+      "L",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Rouge"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 9,
+    "nom": "T-shirt Signature matière thermique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 80.82,
+    "tailles_disponibles": [
+      "S",
+      "L",
+      "XS",
+      "XL",
+      "M",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Vert",
+      "Blanc"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 10,
+    "nom": "T-shirt Essential laine mérinos",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 90.28,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Blanc",
+      "Bleu"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 11,
+    "nom": "Pull Heritage tissu technique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 31.22,
+    "tailles_disponibles": [
+      "L",
+      "M",
+      "XL",
+      "XXL",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Noir",
+      "Rouge"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 12,
+    "nom": "T-shirt Heritage mesh respirant",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 75.21,
+    "tailles_disponibles": [
+      "S",
+      "L",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Bleu",
+      "Gris",
+      "Marine"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 13,
+    "nom": "T-shirt Signature polyester recyclé",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 162.82,
+    "tailles_disponibles": [
+      "XXL",
+      "XL",
+      "XS",
+      "M",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Rouge",
+      "Gris",
+      "Vert",
+      "Noir"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 14,
+    "nom": "Chaussures Fusion polyester recyclé",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 145.91,
+    "tailles_disponibles": [
+      40,
+      39,
+      42,
+      41,
+      44,
+      43,
+      38
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Blanc",
+      "Rouge",
+      "Bleu"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 15,
+    "nom": "Chaussures Classic tissu technique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 178.72,
+    "tailles_disponibles": [
+      42,
+      41,
+      44,
+      39,
+      40
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir",
+      "Bleu"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 16,
+    "nom": "Chaussures Urban fibre organique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 151.44,
+    "tailles_disponibles": [
+      45,
+      38,
+      43,
+      40,
+      41
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige",
+      "Marine",
+      "Bleu"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 17,
+    "nom": "Pantalon Urban fibre organique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 47.3,
+    "tailles_disponibles": [
+      "L",
+      "S",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Beige",
+      "Marine",
+      "Rouge",
+      "Blanc"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 18,
+    "nom": "T-shirt Dynamic coton",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 61.87,
+    "tailles_disponibles": [
+      "S",
+      "XXL",
+      "XL",
+      "L",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Bleu",
+      "Rouge",
+      "Gris"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 19,
+    "nom": "T-shirt Performance fibre organique",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 80.7,
+    "tailles_disponibles": [
+      "XS",
+      "XL",
+      "L",
+      "M",
+      "S",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Noir",
+      "Rouge",
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 20,
+    "nom": "Chaussures Minimal mesh respirant",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 90.72,
+    "tailles_disponibles": [
+      39,
+      38,
+      45,
+      40,
+      43
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Blanc",
+      "Gris",
+      "Bleu"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 21,
+    "nom": "T-shirt Modern fibre organique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 39.09,
+    "tailles_disponibles": [
+      "S",
+      "M",
+      "L",
+      "XXL",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 22,
+    "nom": "Pull Fusion laine mérinos",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 62.94,
+    "tailles_disponibles": [
+      "M",
+      "S",
+      "XS",
+      "L",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Blanc"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 23,
+    "nom": "Pull Heritage tissu renforcé",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 35.5,
+    "tailles_disponibles": [
+      "S",
+      "M",
+      "XL",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Gris"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 24,
+    "nom": "Pantalon Heritage denim stretch",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 176.05,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Marine",
+      "Blanc",
+      "Rouge"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 25,
+    "nom": "Pull Core fibre organique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 119.11,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 26,
+    "nom": "Pantalon Heritage tissu renforcé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 116.19,
+    "tailles_disponibles": [
+      "S",
+      "XL",
+      "XXL",
+      "L",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Gris"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 27,
+    "nom": "Pantalon Urban tissu technique",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 179.73,
+    "tailles_disponibles": [
+      "S",
+      "XXL",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige",
+      "Marine",
+      "Gris",
+      "Blanc"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 28,
+    "nom": "Pantalon Minimal tissu renforcé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 48.38,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "XL",
+      "S",
+      "M",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Rouge",
+      "Bleu",
+      "Blanc"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 29,
+    "nom": "T-shirt Urban laine mérinos",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 108.58,
+    "tailles_disponibles": [
+      "XXL",
+      "M",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Vert",
+      "Rouge",
+      "Gris",
+      "Blanc"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 30,
+    "nom": "Pull Performance fibre organique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 65.45,
+    "tailles_disponibles": [
+      "S",
+      "XL",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 31,
+    "nom": "Pull Modern tissu renforcé",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 83.38,
+    "tailles_disponibles": [
+      "M",
+      "XL",
+      "L",
+      "XS",
+      "S",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Vert",
+      "Beige",
+      "Gris",
+      "Bleu"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 32,
+    "nom": "Pantalon Heritage denim stretch",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 126.31,
+    "tailles_disponibles": [
+      "S",
+      "XS",
+      "XL",
+      "L",
+      "XXL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Marine"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 33,
+    "nom": "Pantalon Core fibre organique",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 22.63,
+    "tailles_disponibles": [
+      "XXL",
+      "XS",
+      "S",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Vert",
+      "Beige",
+      "Marine",
+      "Gris"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 34,
+    "nom": "Chaussures Heritage matière thermique",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 66.14,
+    "tailles_disponibles": [
+      38,
+      42,
+      45,
+      44,
+      39,
+      41
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Bleu",
+      "Gris",
+      "Blanc",
+      "Rouge"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 35,
+    "nom": "T-shirt Heritage fibre organique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 188.63,
+    "tailles_disponibles": [
+      "L",
+      "XL",
+      "XS",
+      "S",
+      "XXL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Gris",
+      "Marine",
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 36,
+    "nom": "T-shirt Minimal denim stretch",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 139.86,
+    "tailles_disponibles": [
+      "XL",
+      "S",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Vert",
+      "Bleu",
+      "Noir"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 37,
+    "nom": "Pantalon Premium polyester recyclé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 92.8,
+    "tailles_disponibles": [
+      "L",
+      "XL",
+      "S",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Vert",
+      "Gris"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 38,
+    "nom": "Pantalon Minimal polyester recyclé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 85.46,
+    "tailles_disponibles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Blanc",
+      "Rouge"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 39,
+    "nom": "T-shirt Premium coton",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 188.35,
+    "tailles_disponibles": [
+      "S",
+      "M",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Noir",
+      "Beige",
+      "Rouge",
+      "Blanc"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 40,
+    "nom": "Pantalon Premium coton",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 58.59,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "XXL",
+      "S",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Gris",
+      "Bleu"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 41,
+    "nom": "Chaussures Performance tissu renforcé",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 174.04,
+    "tailles_disponibles": [
+      43,
+      38,
+      45,
+      41,
+      39,
+      42,
+      44
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Gris"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 42,
+    "nom": "Pull Street tissu renforcé",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 148.41,
+    "tailles_disponibles": [
+      "XL",
+      "XXL",
+      "L",
+      "XS",
+      "S",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Vert",
+      "Beige",
+      "Blanc",
+      "Marine"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 43,
+    "nom": "T-shirt Heritage coton",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 91.58,
+    "tailles_disponibles": [
+      "L",
+      "M",
+      "S",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Beige"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 44,
+    "nom": "Pull Urban mesh respirant",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 177.7,
+    "tailles_disponibles": [
+      "XS",
+      "L",
+      "M",
+      "XL",
+      "XXL",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Marine",
+      "Noir"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 45,
+    "nom": "Pull Signature mesh respirant",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 104.07,
+    "tailles_disponibles": [
+      "S",
+      "XL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Rouge",
+      "Noir"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 46,
+    "nom": "Pantalon Active tissu renforcé",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 66.41,
+    "tailles_disponibles": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Rouge",
+      "Noir"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 47,
+    "nom": "Pantalon Signature polyester recyclé",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 114.68,
+    "tailles_disponibles": [
+      "S",
+      "XS",
+      "L",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Vert",
+      "Rouge",
+      "Beige"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 48,
+    "nom": "Pull Core denim stretch",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 111.4,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "M",
+      "XL",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Rouge",
+      "Marine",
+      "Blanc"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 49,
+    "nom": "Pantalon Dynamic denim stretch",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 185.16,
+    "tailles_disponibles": [
+      "XS",
+      "XL",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir",
+      "Bleu",
+      "Vert",
+      "Marine"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 50,
+    "nom": "T-shirt Urban tissu renforcé",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 151.2,
+    "tailles_disponibles": [
+      "XS",
+      "XL",
+      "M",
+      "L",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Gris"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 51,
+    "nom": "Chaussures Performance mesh respirant",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 31.64,
+    "tailles_disponibles": [
+      42,
+      40,
+      41,
+      45,
+      39
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Blanc"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 52,
+    "nom": "T-shirt Urban denim stretch",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 94.66,
+    "tailles_disponibles": [
+      "XXL",
+      "XS",
+      "M",
+      "L",
+      "S",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Bleu"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 53,
+    "nom": "Pull Premium denim stretch",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 157.48,
+    "tailles_disponibles": [
+      "XS",
+      "M",
+      "L",
+      "XXL",
+      "S",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige",
+      "Gris",
+      "Vert",
+      "Blanc"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 54,
+    "nom": "Pull Active coton",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 139.98,
+    "tailles_disponibles": [
+      "S",
+      "XXL",
+      "XL",
+      "M",
+      "XS",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Vert",
+      "Marine"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 55,
+    "nom": "Chaussures Classic textile léger",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 171.16,
+    "tailles_disponibles": [
+      45,
+      42,
+      40,
+      38
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Marine",
+      "Vert",
+      "Beige"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 56,
+    "nom": "Pull Premium coton",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 109.29,
+    "tailles_disponibles": [
+      "XS",
+      "M",
+      "L",
+      "XXL",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Bleu"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 57,
+    "nom": "T-shirt Essential denim stretch",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 141.31,
+    "tailles_disponibles": [
+      "XL",
+      "XS",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Gris",
+      "Vert",
+      "Bleu",
+      "Marine"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 58,
+    "nom": "Chaussures Sport mesh respirant",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 33.14,
+    "tailles_disponibles": [
+      40,
+      43,
+      39,
+      38
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Blanc",
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 59,
+    "nom": "Pull Fusion polyester recyclé",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 102.98,
+    "tailles_disponibles": [
+      "L",
+      "XXL",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Gris",
+      "Vert",
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 60,
+    "nom": "Pantalon Minimal laine mérinos",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 71.29,
+    "tailles_disponibles": [
+      "XL",
+      "S",
+      "M",
+      "L",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 61,
+    "nom": "T-shirt Sport coton",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 172.76,
+    "tailles_disponibles": [
+      "S",
+      "L",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Blanc",
+      "Gris",
+      "Noir",
+      "Bleu"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 62,
+    "nom": "T-shirt Core fibre organique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 66.19,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "M",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Marine"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 63,
+    "nom": "Pull Street laine mérinos",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 61.56,
+    "tailles_disponibles": [
+      "XS",
+      "S",
+      "XXL",
+      "M",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Noir"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 64,
+    "nom": "Chaussures Urban fibre organique",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 120.1,
+    "tailles_disponibles": [
+      41,
+      44,
+      42,
+      43,
+      39,
+      38
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Vert",
+      "Marine"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 65,
+    "nom": "T-shirt Dynamic mesh respirant",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 183.25,
+    "tailles_disponibles": [
+      "S",
+      "XXL",
+      "M",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Noir",
+      "Gris"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 66,
+    "nom": "Pull Dynamic matière thermique",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 150.24,
+    "tailles_disponibles": [
+      "L",
+      "XXL",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Marine"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 67,
+    "nom": "Pantalon Core fibre organique",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 53.72,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "M",
+      "XS",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Bleu",
+      "Vert",
+      "Gris"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 68,
+    "nom": "Pull Core laine mérinos",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 68.65,
+    "tailles_disponibles": [
+      "S",
+      "XL",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Marine",
+      "Rouge",
+      "Bleu"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 69,
+    "nom": "Pull Premium tissu renforcé",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 32.44,
+    "tailles_disponibles": [
+      "L",
+      "M",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Vert",
+      "Gris",
+      "Beige"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 70,
+    "nom": "Pull Sport mesh respirant",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 39.81,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "M",
+      "S",
+      "XL",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Marine",
+      "Blanc",
+      "Noir",
+      "Beige"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 71,
+    "nom": "T-shirt Classic tissu renforcé",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 58.87,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "XS",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Rouge",
+      "Blanc"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 72,
+    "nom": "Chaussures Heritage matière thermique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 80.34,
+    "tailles_disponibles": [
+      38,
+      42,
+      44,
+      41,
+      45,
+      43
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Gris",
+      "Beige",
+      "Blanc",
+      "Marine"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 73,
+    "nom": "T-shirt Performance textile léger",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 26.14,
+    "tailles_disponibles": [
+      "XXL",
+      "M",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Rouge",
+      "Vert",
+      "Marine"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 74,
+    "nom": "Pantalon Premium matière thermique",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 95.64,
+    "tailles_disponibles": [
+      "L",
+      "XXL",
+      "XL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Gris"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 75,
+    "nom": "Pull Classic laine mérinos",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 181.64,
+    "tailles_disponibles": [
+      "L",
+      "S",
+      "XXL",
+      "XS",
+      "XL",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 76,
+    "nom": "Pull Essential denim stretch",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 125.73,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "M",
+      "XXL"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Beige",
+      "Rouge"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 77,
+    "nom": "T-shirt Urban coton",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 142.65,
+    "tailles_disponibles": [
+      "XXL",
+      "XS",
+      "M",
+      "S",
+      "XL",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Bleu",
+      "Rouge",
+      "Gris",
+      "Marine"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 78,
+    "nom": "T-shirt Heritage tissu renforcé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 116.8,
+    "tailles_disponibles": [
+      "L",
+      "XXL",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Marine",
+      "Noir",
+      "Vert"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 79,
+    "nom": "Pull Fusion tissu renforcé",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 170.98,
+    "tailles_disponibles": [
+      "L",
+      "XL",
+      "M",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 80,
+    "nom": "Pantalon Fusion tissu renforcé",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 56.1,
+    "tailles_disponibles": [
+      "L",
+      "S",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Bleu",
+      "Blanc"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 81,
+    "nom": "Pull Essential denim stretch",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 186.81,
+    "tailles_disponibles": [
+      "S",
+      "L",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Beige",
+      "Marine",
+      "Rouge",
+      "Vert"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 82,
+    "nom": "Chaussures Heritage denim stretch",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 150.37,
+    "tailles_disponibles": [
+      42,
+      40,
+      43,
+      41,
+      39
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Marine"
+    ],
+    "marque": "Adidas"
+  },
+  {
+    "id": 83,
+    "nom": "Pantalon Classic coton",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 177.43,
+    "tailles_disponibles": [
+      "XL",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir",
+      "Marine",
+      "Beige",
+      "Blanc"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 84,
+    "nom": "Pull Essential fibre organique",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 183.56,
+    "tailles_disponibles": [
+      "S",
+      "M",
+      "L",
+      "XS",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Beige",
+      "Marine",
+      "Bleu",
+      "Gris"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 85,
+    "nom": "Chaussures Urban tissu technique",
+    "description_courte": "Conception ergonomique pour un confort prolongé.",
+    "prix": 163.6,
+    "tailles_disponibles": [
+      44,
+      39,
+      45,
+      41,
+      42,
+      43
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 86,
+    "nom": "Pantalon Premium textile léger",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 162.03,
+    "tailles_disponibles": [
+      "XL",
+      "M",
+      "L",
+      "XS",
+      "XXL",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Marine",
+      "Bleu"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 87,
+    "nom": "T-shirt Essential mesh respirant",
+    "description_courte": "Design contemporain et coupe précise.",
+    "prix": 86.59,
+    "tailles_disponibles": [
+      "XL",
+      "M",
+      "XXL",
+      "XS",
+      "S",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Bleu"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 88,
+    "nom": "Pull Essential coton",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 116.77,
+    "tailles_disponibles": [
+      "XS",
+      "S",
+      "XL",
+      "XXL",
+      "M",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Vert",
+      "Beige",
+      "Rouge"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 89,
+    "nom": "Chaussures Fusion laine mérinos",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 186.93,
+    "tailles_disponibles": [
+      45,
+      41,
+      43,
+      42,
+      40,
+      38,
+      44
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige",
+      "Vert"
+    ],
+    "marque": "Levi's"
+  },
+  {
+    "id": 90,
+    "nom": "Pantalon Core denim stretch",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 117.85,
+    "tailles_disponibles": [
+      "XXL",
+      "L",
+      "XL",
+      "XS",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Blanc",
+      "Gris",
+      "Vert"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 91,
+    "nom": "T-shirt Active tissu technique",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 101.96,
+    "tailles_disponibles": [
+      "XL",
+      "L",
+      "S"
+    ],
+    "couleurs_disponibles": [
+      "Marine",
+      "Bleu",
+      "Noir",
+      "Beige",
+      "Blanc"
+    ],
+    "marque": "Zara"
+  },
+  {
+    "id": 92,
+    "nom": "Pull Street mesh respirant",
+    "description_courte": "Style polyvalent adapté au quotidien.",
+    "prix": 48.04,
+    "tailles_disponibles": [
+      "XS",
+      "XXL",
+      "XL",
+      "L",
+      "M"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Noir",
+      "Blanc",
+      "Vert",
+      "Bleu"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 93,
+    "nom": "Pull Minimal denim stretch",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 55.12,
+    "tailles_disponibles": [
+      "L",
+      "XS",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Bleu"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 94,
+    "nom": "T-shirt Heritage coton",
+    "description_courte": "Confort supérieur et maintien optimal.",
+    "prix": 37.34,
+    "tailles_disponibles": [
+      "S",
+      "XS",
+      "M",
+      "XXL",
+      "XL",
+      "L"
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Rouge",
+      "Gris",
+      "Marine"
+    ],
+    "marque": "Uniqlo"
+  },
+  {
+    "id": 95,
+    "nom": "Chaussures Active tissu technique",
+    "description_courte": "Matériaux techniques et respirants.",
+    "prix": 30.83,
+    "tailles_disponibles": [
+      44,
+      39,
+      45,
+      41
+    ],
+    "couleurs_disponibles": [
+      "Noir",
+      "Beige"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 96,
+    "nom": "Chaussures Street denim stretch",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 145.07,
+    "tailles_disponibles": [
+      43,
+      44,
+      45,
+      38
+    ],
+    "couleurs_disponibles": [
+      "Bleu",
+      "Blanc",
+      "Gris",
+      "Rouge",
+      "Vert"
+    ],
+    "marque": "Puma"
+  },
+  {
+    "id": 97,
+    "nom": "Chaussures Classic polyester recyclé",
+    "description_courte": "Produit pensé pour un usage intensif.",
+    "prix": 146.83,
+    "tailles_disponibles": [
+      40,
+      44,
+      45,
+      39
+    ],
+    "couleurs_disponibles": [
+      "Gris",
+      "Bleu",
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "Nike"
+  },
+  {
+    "id": 98,
+    "nom": "T-shirt Essential fibre organique",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 88.55,
+    "tailles_disponibles": [
+      "M",
+      "S",
+      "L",
+      "XXL",
+      "XS",
+      "XL"
+    ],
+    "couleurs_disponibles": [
+      "Rouge",
+      "Blanc",
+      "Beige"
+    ],
+    "marque": "H&M"
+  },
+  {
+    "id": 99,
+    "nom": "Pull Dynamic polyester recyclé",
+    "description_courte": "Finition premium avec matériaux sélectionnés.",
+    "prix": 158.31,
+    "tailles_disponibles": [
+      "L",
+      "XXL",
+      "M",
+      "S",
+      "XL",
+      "XS"
+    ],
+    "couleurs_disponibles": [
+      "Blanc",
+      "Rouge",
+      "Marine",
+      "Noir",
+      "Vert"
+    ],
+    "marque": "Decathlon"
+  },
+  {
+    "id": 100,
+    "nom": "Chaussures Urban mesh respirant",
+    "description_courte": "Performance et durabilité optimisées.",
+    "prix": 58.81,
+    "tailles_disponibles": [
+      44,
+      45,
+      42,
+      41,
+      40
+    ],
+    "couleurs_disponibles": [
+      "Beige",
+      "Rouge"
+    ],
+    "marque": "Levi's"
+  }
+]

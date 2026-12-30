@@ -138,7 +138,7 @@ export function useSubmissions() {
     saveSubmissions(data);
     refreshSubmissions();
 
-    console.log(`Submission added to ${type}:`, submission);
+    return submission;
   };
 
   /**
@@ -179,6 +179,42 @@ export function useSubmissions() {
     if (index === -1) return;
 
     data[formType][index].status = status;
+    saveSubmissions(data);
+    refreshSubmissions();
+  };
+
+  /**
+   * Mettre à jour les champs d'une soumission
+   * @param {string} id
+   * @param {string} formType
+   * @param {object} updates
+   * @returns {object|null} la soumission mise à jour
+   */
+  const updateSubmission = (id, formType, updates) => {
+    const data = loadSubmissions();
+    const list = data[formType];
+    if (!list) return null;
+
+    const index = list.findIndex(s => s.id === id);
+    if (index === -1) return null;
+
+    list[index] = { ...list[index], ...updates, id, updatedAt: new Date().toISOString() };
+    saveSubmissions(data);
+    refreshSubmissions();
+
+    return list[index];
+  };
+
+  /**
+   * Supprimer une soumission
+   * @param {string} id
+   * @param {string} formType
+   */
+  const deleteSubmission = (id, formType) => {
+    const data = loadSubmissions();
+    if (!data[formType]) return;
+
+    data[formType] = data[formType].filter(s => s.id !== id);
     saveSubmissions(data);
     refreshSubmissions();
   };
@@ -294,7 +330,7 @@ export function useSubmissions() {
       contentUpload: []
     };
     saveSubmissions(empty);
-    console.log('All submissions cleared');
+    refreshSubmissions();
   };
 
   return {
@@ -302,6 +338,8 @@ export function useSubmissions() {
     getByType,
     addSubmission,
     updateSubmissionStatus,
+    updateSubmission,
+    deleteSubmission,
     refreshSubmissions,
     search,
     getStats,

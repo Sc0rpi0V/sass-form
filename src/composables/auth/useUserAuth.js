@@ -1,4 +1,4 @@
-import { ref, onMounted } from 'vue';
+import { ref } from 'vue';
 import { useSubmissions } from '@/composables/submissions/useSubmissions';
 
 const STORAGE_KEY = 'user-auth';
@@ -92,11 +92,10 @@ export function useUserAuth() {
     return isAuthenticated.value && user.value !== null;
   };
 
-  onMounted(() => {
-    if (!isAuthenticated.value) {
-      loadAuthState();
-    }
-  });
+  // État partagé au niveau du module : chargé une fois, utilisable aussi hors composant (garde du routeur).
+  if (!isAuthenticated.value) {
+    loadAuthState();
+  }
 
   return {
     isAuthenticated,
